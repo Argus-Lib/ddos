@@ -29,3 +29,11 @@ Composes with [rate-limit](../rate-limit/) — rate-limit is the app-layer throt
 ## License
 
 Apache-2.0.
+
+## Implementation status
+
+🚧 **Scaffold.** Directory convention and threat model are in place. The Node
+reference (`node/`) exposes a private package `@argus-lib/ddos` awaiting the first
+implementation; language ports (`python/ go/ rust/ php/ ruby/ cpp/ java/ zig/`)
+will mirror it once `spec/vectors` is defined. Contributions welcome — see
+[CONTRIBUTING.md](../CONTRIBUTING.md).

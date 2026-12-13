@@ -1,0 +1,10 @@
+{
+  "name": "@argus-lib/ddos",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Application-layer DoS guards — slowloris timeouts, request-size/flood limits, concurrency caps",
+  "type": "module",
+  "license": "Apache-2.0",
+  "repository": { "type": "git", "url": "git+https://github.com/Argus-Lib/ddos.git" },
+  "scripts": { "build": "echo 'scaffold — implementation pending'", "test": "echo 'scaffold — implementation pending'" }
+}
